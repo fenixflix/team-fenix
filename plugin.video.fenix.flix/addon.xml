@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.fenix.flix"
+       version="1.0.0"
+       name="[B][COLOR firebrick]FENIX[/COLOR] [COLOR white]FLIX[/COLOR][/B]"
+       provider-name="Team Fênix">
+    <requires>
+        <import addon="xbmc.python" version="3.0.0" />
+        <import addon="script.module.requests"/>
+        <import addon="inputstream.adaptive" />
+    </requires>
+    <extension point="xbmc.python.pluginsource" library="default.py">
+        <provides>video</provides>
+    </extension>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="pt_BR">TV [COLOR firebrick]l[/COLOR] FILMES [COLOR firebrick]l[/COLOR] SERIES [COLOR firebrick]l[/COLOR] ANIMES [COLOR firebrick]l[/COLOR] LANCAMENTOS [COLOR firebrick]l[/COLOR] FHD [COLOR firebrick]l[/COLOR] 4K</summary>
+	
+	<description lang="pt_BR">[COLOR firebrick]l[/COLOR] O autor nao hospeda nem possui nenhum conteudo encontrado neste addon. O autor nao e responsavel pelo uso e pelo conteudo encontrado neste addon [COLOR firebrick]l[/COLOR]
+
+l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/COLOR]</description>
+    <disclaimer lang="pt_BR">O autor nao e de forma alguma afiliado a Kodi, a Team Kodi ou a XBMC Foundation. Este e um recurso sem fins lucrativos, organizado exclusivamente para fins educacionais e protegido pela doutrina de uso justo da Lei de Direitos Autorais, especificamente a secao 107, que promove a liberdade de expressao, permitindo o uso nao licenciado de obras protegidas por direitos autorais.</disclaimer>
+	<website>www.fenixflix.ml</website>
+    <email></email>
+        <platform>all</platform>
+        <license>GPL-2.0-or-later</license>
+        <assets>
+            <icon>icon.png</icon>
+            <fanart>fanart.jpg</fanart>
+            <screenshot>resources/screenshots/01.jpg</screenshot>
+            <screenshot>resources/screenshots/02.jpg</screenshot>
+            <screenshot>resources/screenshots/03.jpg</screenshot>
+        </assets>
+        <news>
+v1.0.0 (2026 - 2027)
+- Fênix - Renascendo das cinzas e trazendo os melhores conteudos para vôce... TMJ!
+- Menu: TV ao Vivo, Filmes, Séries, Animes, Novelas e Pluto TV!
+- Popup de boas-vindas/suporte ao abrir o addon
+- Baseado em projeto de código aberto (GPL-2.0-or-later)
+- Team Fênix
+        </news>
+    </extension>
+</addon>

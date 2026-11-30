@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <controls>
+        <control type="image" id="4001">
+            <left>1660</left><top>857</top><width>230</width><height>193</height>
+            <texture>watermark_rodape.png</texture>
+            <aspectratio>keep</aspectratio>
+        </control>
+    </controls>
+</window>

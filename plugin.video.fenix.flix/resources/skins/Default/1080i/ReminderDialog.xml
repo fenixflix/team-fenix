@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">2002</defaultcontrol>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="CC000000">transparent.png</texture>
+        </control>
+
+        <control type="image">
+            <left>660</left><top>170</top><width>600</width><height>740</height>
+            <texture colordiffuse="F01A1A1A">transparent.png</texture>
+        </control>
+        <control type="image">
+            <left>660</left><top>170</top><width>600</width><height>8</height>
+            <texture colordiffuse="FFB22222">transparent.png</texture>
+        </control>
+
+        <control type="label">
+            <left>700</left><top>205</top><width>520</width><height>70</height>
+            <font>font24_title</font>
+            <align>center</align>
+            <textcolor>FFFFFFFF</textcolor>
+            <label>[B]ASSISTA SEM[CR][COLOR firebrick]INTERRUPÇÕES[/COLOR][/B]</label>
+        </control>
+
+        <control type="image">
+            <left>780</left><top>300</top><width>360</width><height>360</height>
+            <aspectratio>keep</aspectratio>
+            <texture>qr_contato.png</texture>
+        </control>
+
+        <control type="label">
+            <left>700</left><top>675</top><width>520</width><height>40</height>
+            <font>font14</font>
+            <align>center</align>
+            <textcolor>FFF2F2F2</textcolor>
+            <label>Escaneie e fale com a gente!</label>
+        </control>
+
+        <control type="button" id="2002">
+            <left>800</left><top>760</top><width>320</width><height>70</height>
+            <font>font16</font>
+            <textcolor>FFF2F2F2</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>Continuar</label>
+            <texturenofocus>button_teamfenix_nofocus.png</texturenofocus>
+            <texturefocus>button_teamfenix_focus.png</texturefocus>
+        </control>
+    </controls>
+</window>

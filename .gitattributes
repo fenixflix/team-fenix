@@ -1,0 +1,15 @@
+# Normalizacao de texto
+*.py    text eol=lf
+*.xml   text eol=lf
+*.po    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+
+# Binarios (nunca converter quebra de linha)
+*.enc   binary
+*.dll   binary
+*.dat   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.zip   binary
