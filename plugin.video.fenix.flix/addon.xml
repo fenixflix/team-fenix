@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="plugin.video.fenix.flix"
-       version="1.0.1"
+       version="1.0.0"
        name="[B][COLOR firebrick]FENIX[/COLOR] [COLOR white]FLIX[/COLOR][/B]"
        provider-name="Team Fênix">
     <requires>
@@ -31,10 +31,6 @@ l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/
             <screenshot>resources/screenshots/03.jpg</screenshot>
         </assets>
         <news>
-v1.0.1 (2026 - 2027)
-- Proteção do código reescrita: compatível com Kodi 19, 20, 21 e 22
-- Removido o PyArmor (runtime nativo quebrava o addon no Kodi)
-- Código distribuído como bytecode cifrado por versão de Python
 v1.0.0 (2026 - 2027)
 - Fênix - Renascendo das cinzas e trazendo os melhores conteudos para vôce... TMJ!
 - Menu: TV ao Vivo, Filmes, Séries, Animes, Novelas e Pluto TV!

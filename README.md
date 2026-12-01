@@ -6,7 +6,7 @@
 
 Repositório Kodi da **Team Fênix** com o addon **Fênix Flix**: TV ao vivo, filmes, séries, animes, novelas e Pluto TV.
 
-> **Versão atual:** `1.0.1`
+> **Versão atual:** `1.0.0`
 
 ---
 
@@ -24,7 +24,7 @@ Pronto: a partir daí as atualizações do addon chegam automaticamente pelo rep
 ## Instalação (zip direto do addon)
 
 Se preferir instalar só o addon, baixe
-[plugin.video.fenix.flix-1.0.1.zip](https://github.com/fenixflix/team-fenix/releases/download/v1.0.1/plugin.video.fenix.flix-1.0.1.zip)
+[plugin.video.fenix.flix-1.0.0.zip](https://github.com/fenixflix/team-fenix/releases/download/v1.0.0/plugin.video.fenix.flix-1.0.0.zip)
 e use **Complementos → Instalar a partir de arquivo zip**.
 
 ## Requisitos
