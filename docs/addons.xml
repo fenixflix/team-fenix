@@ -3,7 +3,7 @@
 <addon id="plugin.video.fenix.flix"
        version="1.0.0"
        name="[B][COLOR firebrick]FENIX[/COLOR] [COLOR white]FLIX[/COLOR][/B]"
-       provider-name="Team FÃªnix">
+       provider-name="Team Fênix">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests"/>
@@ -33,22 +33,22 @@ l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/
         </assets>
         <news>
 v1.0.0 (2026 - 2027)
-- FÃªnix - Renascendo das cinzas e trazendo os melhores conteudos para vÃ´ce... TMJ!
-- Menu: TV ao Vivo, Filmes, SÃ©ries, Animes, Novelas e Pluto TV!
+- Fênix - Renascendo das cinzas e trazendo os melhores conteudos para vôce... TMJ!
+- Menu: TV ao Vivo, Filmes, Séries, Animes, Novelas e Pluto TV!
 - Popup de boas-vindas/suporte ao abrir o addon
-- Baseado em projeto de cÃ³digo aberto (GPL-2.0-or-later)
-- Team FÃªnix
+- Baseado em projeto de código aberto (GPL-2.0-or-later)
+- Team Fênix
         </news>
     </extension>
 </addon>
 <addon id="repository.teamfenix"
-       name="Team FÃªnix Repository"
+       name="Team Fênix Repository"
        version="1.0.0"
-       provider-name="Team FÃªnix">
+       provider-name="Team Fênix">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
     </requires>
-    <extension point="xbmc.addon.repository" name="Team FÃªnix Repository">
+    <extension point="xbmc.addon.repository" name="Team Fênix Repository">
         <dir>
             <info compressed="false">https://fenixflix.github.io/team-fenix/addons.xml</info>
             <checksum>https://fenixflix.github.io/team-fenix/addons.xml.md5</checksum>
@@ -56,10 +56,10 @@ v1.0.0 (2026 - 2027)
         </dir>
     </extension>
     <extension point="xbmc.addon.metadata">
-        <summary lang="pt_BR">RepositÃ³rio oficial da Team FÃªnix</summary>
-        <summary lang="en_GB">Team FÃªnix official repository</summary>
-        <description lang="pt_BR">RepositÃ³rio oficial da Team FÃªnix. Instale por aqui o addon FÃªnix Flix e receba as atualizaÃ§Ãµes automaticamente.</description>
-        <description lang="en_GB">Team FÃªnix official repository. Install the FÃªnix Flix addon and get automatic updates.</description>
+        <summary lang="pt_BR">Repositório oficial da Team Fênix</summary>
+        <summary lang="en_GB">Team Fênix official repository</summary>
+        <description lang="pt_BR">Repositório oficial da Team Fênix. Instale por aqui o addon Fênix Flix e receba as atualizações automaticamente.</description>
+        <description lang="en_GB">Team Fênix official repository. Install the Fênix Flix addon and get automatic updates.</description>
         <platform>all</platform>
         <license>GPL-2.0-or-later</license>
         <assets>
@@ -68,7 +68,7 @@ v1.0.0 (2026 - 2027)
         </assets>
         <news>
 v1.0.0
-- RepositÃ³rio oficial Team FÃªnix
+- Repositório oficial Team Fênix
         </news>
     </extension>
 </addon>

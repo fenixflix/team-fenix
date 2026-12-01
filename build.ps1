@@ -51,7 +51,7 @@ foreach ($dir in $addonDirs) {
     $addonXmlPath = Join-Path $dir.FullName 'addon.xml'
     if (-not (Test-Path -LiteralPath $addonXmlPath)) { continue }
 
-    [xml]$xml = Get-Content -LiteralPath $addonXmlPath -Raw
+    [xml]$xml = Get-Content -LiteralPath $addonXmlPath -Raw -Encoding UTF8
     $id      = $xml.addon.id
     $version = $xml.addon.version
 
@@ -66,7 +66,7 @@ foreach ($dir in $addonDirs) {
         if (Test-Path -LiteralPath $p) { Copy-Item -LiteralPath $p -Destination $target -Force }
     }
 
-    $body = (Get-Content -LiteralPath $addonXmlPath -Raw) -replace '(?s)^\s*<\?xml[^>]*\?>', ''
+    $body = (Get-Content -LiteralPath $addonXmlPath -Raw -Encoding UTF8) -replace '(?s)^\s*<\?xml[^>]*\?>', ''
     $blocks += $body.Trim()
     Write-Host ("  + {0} {1}  ->  {2}/{3}" -f $id, $version, $id, $zipName)
 }
