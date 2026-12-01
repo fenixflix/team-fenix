@@ -6,7 +6,7 @@
 
 Repositório Kodi da **Team Fênix** com o addon **Fênix Flix**: TV ao vivo, filmes, séries, animes, novelas e Pluto TV.
 
-> **Versão atual:** `1.0.0`
+> **Versão atual:** `1.0.1`
 
 ---
 
@@ -24,7 +24,7 @@ Pronto: a partir daí as atualizações do addon chegam automaticamente pelo rep
 ## Instalação (zip direto do addon)
 
 Se preferir instalar só o addon, baixe
-[plugin.video.fenix.flix-1.0.0.zip](https://github.com/fenixflix/team-fenix/releases/download/v1.0.0/plugin.video.fenix.flix-1.0.0.zip)
+[plugin.video.fenix.flix-1.0.1.zip](https://github.com/fenixflix/team-fenix/releases/download/v1.0.1/plugin.video.fenix.flix-1.0.1.zip)
 e use **Complementos → Instalar a partir de arquivo zip**.
 
 ## Requisitos
@@ -57,10 +57,10 @@ O repositório é servido em **https://fenixflix.github.io/team-fenix/** (GitHub
 ```
 plugin.video.fenix.flix/
 ├── addon.xml                  # Manifesto do addon (id, versao, dependencias)
-├── default.py                 # Ponto de entrada (plugin)
-├── service.py                 # Servico em segundo plano
-├── default.enc / service.enc  # Modulos compilados/ofuscados (PyArmor)
-├── pytransform/               # Runtime do PyArmor
+├── default.py                 # Loader do ponto de entrada (plugin)
+├── service.py                 # Loader do servico em segundo plano
+├── _fenix_core.py             # Runtime de carga (decifra e executa o bytecode)
+├── *.fbc                      # Bytecode comprimido e cifrado, por versao de Python
 └── resources/
     ├── settings.xml           # Configuracoes do addon
     ├── lib/                   # Modulos internos (VOD, live, proxy, EPG, TMDB...)
@@ -71,7 +71,24 @@ plugin.video.fenix.flix/
     └── skins/Default/         # Janelas e midia da skin
 ```
 
-Os arquivos `.enc` sao os modulos protegidos com [PyArmor](https://pyarmor.readthedocs.io/); o codigo-fonte correspondente nao e distribuido.
+Cada `.py` do addon e apenas um loader de ~15 linhas; o codigo real esta no
+container `.fbc` correspondente, gravado como **bytecode** (nao como fonte),
+comprimido com zlib e cifrado com HMAC-SHA256 (encrypt-then-MAC).
+
+O container traz uma variante por versao de Python, escolhida em tempo de
+execucao, o que cobre **todas as versoes atuais do Kodi**:
+
+| Kodi | Python |
+|---|---|
+| 19 Matrix | 3.9 |
+| 20 Nexus / 21 Omega | 3.11 |
+| 22 Piers | 3.14 |
+| 23 (master) | 3.15 |
+
+Essa abordagem substituiu o PyArmor: o Kodi cria um sub-interpretador novo a
+cada execucao de addon (`Py_NewInterpreter`), e o runtime nativo do PyArmor 7
+so gera bytecode para o Python usado no build (3.8) e o do PyArmor 8/9 falha a
+partir do segundo sub-interpretador. O loader atual nao usa runtime nativo.
 
 ## Atualizar o repositorio
 

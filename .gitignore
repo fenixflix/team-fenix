@@ -24,3 +24,6 @@ desktop.ini
 # Builds locais (os zips do repositorio ficam em docs/ e sao versionados)
 dist/
 /*.zip
+
+# Ferramenta de protecao/empacotamento (uso local, nao vai para o repo publico)
+PROTEGER_V5/
