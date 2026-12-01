@@ -40,6 +40,17 @@ function New-AddonZip {
 if (Test-Path -LiteralPath $OutDir) { Remove-Item -LiteralPath $OutDir -Recurse -Force }
 New-Item -ItemType Directory -Path $OutDir -Force | Out-Null
 
+# Listagem no formato de indice de diretorio (o Kodi le os <a href> ao navegar por HTTP)
+function New-IndexHtml {
+    param([string]$Dir, [string]$Title, [string[]]$Entries)
+
+    $items = ($Entries | Sort-Object | ForEach-Object { '    <li><a href="{0}">{0}</a></li>' -f $_ }) -join "`n"
+    $html  = "<!DOCTYPE html>`n<html>`n<head><meta charset=`"utf-8`"><title>Index of $Title</title></head>`n" +
+             "<body>`n<h1>Index of $Title</h1>`n<ul>`n$items`n</ul>`n</body>`n</html>`n"
+
+    [System.IO.File]::WriteAllText((Join-Path $Dir 'index.html'), $html, (New-Object System.Text.UTF8Encoding($false)))
+}
+
 $addonDirs = Get-ChildItem -LiteralPath $Root -Directory |
     Where-Object { $_.Name -match '^(plugin|repository|script|skin|resource|service)\.' } |
     Sort-Object Name
@@ -66,6 +77,8 @@ foreach ($dir in $addonDirs) {
         if (Test-Path -LiteralPath $p) { Copy-Item -LiteralPath $p -Destination $target -Force }
     }
 
+    New-IndexHtml -Dir $target -Title "/$id/" -Entries (Get-ChildItem -LiteralPath $target -File | Select-Object -ExpandProperty Name)
+
     $body = (Get-Content -LiteralPath $addonXmlPath -Raw -Encoding UTF8) -replace '(?s)^\s*<\?xml[^>]*\?>', ''
     $blocks += $body.Trim()
     Write-Host ("  + {0} {1}  ->  {2}/{3}" -f $id, $version, $id, $zipName)
@@ -80,6 +93,9 @@ $addonsPath = Join-Path $OutDir 'addons.xml'
 
 $md5 = (Get-FileHash -LiteralPath $addonsPath -Algorithm MD5).Hash.ToLower()
 [System.IO.File]::WriteAllText((Join-Path $OutDir 'addons.xml.md5'), $md5, $utf8NoBom)
+
+New-IndexHtml -Dir $OutDir -Title "/" -Entries (
+    Get-ChildItem -LiteralPath $OutDir | Where-Object { $_.Name -ne 'index.html' } | Select-Object -ExpandProperty Name)
 
 Write-Host ""
 Write-Host ("addons.xml gerado com {0} addon(s) - md5 {1}" -f $addonDirs.Count, $md5)
