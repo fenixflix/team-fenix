@@ -1,14 +1,31 @@
-# Fênix Flix — Addon para Kodi
+# Fênix Flix — Repositório oficial Team Fênix (Kodi)
 
 [![Kodi](https://img.shields.io/badge/Kodi-19%2B-blue.svg)](https://kodi.tv)
-[![Python](https://img.shields.io/badge/Python-3.x-yellow.svg)](https://www.python.org)
 [![License](https://img.shields.io/badge/License-GPL--2.0--or--later-green.svg)](LICENSE)
+[![Repo](https://img.shields.io/badge/Reposit%C3%B3rio-Online-brightgreen.svg)](https://fenixflix.github.io/team-fenix/addons.xml)
 
-Addon de vídeo para **Kodi** da **Team Fênix**: TV ao vivo, filmes, séries, animes, novelas e Pluto TV.
+Repositório Kodi da **Team Fênix** com o addon **Fênix Flix**: TV ao vivo, filmes, séries, animes, novelas e Pluto TV.
 
 > **Versão atual:** `1.0.0`
 
 ---
+
+## Instalação (pelo repositório)
+
+1. Baixe o **zip do repositório**:
+   [repository.teamfenix-1.0.0.zip](https://github.com/fenixflix/team-fenix/raw/main/docs/repository.teamfenix/repository.teamfenix-1.0.0.zip)
+2. No Kodi: **Complementos → Instalar a partir de arquivo zip** → selecione o zip baixado.
+3. Vá em **Complementos → Instalar a partir do repositório**.
+4. Escolha **Team Fênix Repository → Complementos de vídeo → Fênix Flix** → **Instalar**.
+5. Abra pelo menu **Vídeos → Complementos**.
+
+Pronto: a partir daí as atualizações do addon chegam automaticamente pelo repositório.
+
+## Instalação (zip direto do addon)
+
+Se preferir instalar só o addon, baixe
+[plugin.video.fenix.flix-1.0.0.zip](https://github.com/fenixflix/team-fenix/releases/download/v1.0.0/plugin.video.fenix.flix-1.0.0.zip)
+e use **Complementos → Instalar a partir de arquivo zip**.
 
 ## Requisitos
 
@@ -19,56 +36,71 @@ Addon de vídeo para **Kodi** da **Team Fênix**: TV ao vivo, filmes, séries, a
 | `script.module.requests` | — |
 | `inputstream.adaptive` | — |
 
-## Instalação
+## Estrutura do repositório
 
-1. Baixe o repositório (ou o arquivo `.zip` da release).
-2. No Kodi: **Complementos → Instalar a partir de arquivo zip**.
-3. Selecione o `.zip` contendo a pasta `plugin.video.fenix.flix/`.
-4. Aguarde o aviso de instalação e abra o addon pelo menu **Vídeos → Complementos**.
+```
+team-fenix/
+├── build.ps1                  # gera docs/ (addons.xml + zips) a partir das pastas de addon
+├── docs/                      # site publicado no GitHub Pages
+│   ├── addons.xml             # indice de addons lido pelo Kodi
+│   ├── addons.xml.md5         # checksum do indice
+│   ├── plugin.video.fenix.flix/
+│   └── repository.teamfenix/
+├── plugin.video.fenix.flix/   # codigo-fonte do addon
+└── repository.teamfenix/      # addon do repositorio (icon, fanart, addon.xml)
+```
 
-## Estrutura
+O repositório é servido em **https://fenixflix.github.io/team-fenix/** (GitHub Pages, pasta `docs/`).
+
+## Estrutura do addon
 
 ```
 plugin.video.fenix.flix/
-├── addon.xml                  # Manifesto do addon (id, versão, dependências)
+├── addon.xml                  # Manifesto do addon (id, versao, dependencias)
 ├── default.py                 # Ponto de entrada (plugin)
-├── service.py                 # Serviço em segundo plano
-├── default.enc / service.enc  # Módulos compilados/ofuscados (PyArmor)
+├── service.py                 # Servico em segundo plano
+├── default.enc / service.enc  # Modulos compilados/ofuscados (PyArmor)
 ├── pytransform/               # Runtime do PyArmor
 └── resources/
-    ├── settings.xml           # Configurações do addon
-    ├── lib/                   # Módulos internos (VOD, live, proxy, EPG, TMDB...)
-    ├── fenix_live/            # Dados do catálogo de TV ao vivo
-    ├── images/                # Ícones e bandeiras
-    ├── language/              # Traduções (pt_BR, en_gb)
+    ├── settings.xml           # Configuracoes do addon
+    ├── lib/                   # Modulos internos (VOD, live, proxy, EPG, TMDB...)
+    ├── fenix_live/            # Dados do catalogo de TV ao vivo
+    ├── images/                # Icones e bandeiras
+    ├── language/              # Traducoes (pt_BR, en_gb)
     ├── screenshots/           # Capturas de tela
-    └── skins/Default/         # Janelas e mídia da skin
+    └── skins/Default/         # Janelas e midia da skin
 ```
 
-Os arquivos `.enc` são os módulos protegidos com [PyArmor](https://pyarmor.readthedocs.io/); o código-fonte correspondente não é distribuído neste repositório.
+Os arquivos `.enc` sao os modulos protegidos com [PyArmor](https://pyarmor.readthedocs.io/); o codigo-fonte correspondente nao e distribuido.
 
-## Configuração
+## Atualizar o repositorio
 
-As opções ficam em **Complementos → Fênix Flix → Configurar** (`resources/settings.xml`), incluindo fontes de catálogo, proxy, legendas e preferências de reprodução.
+```powershell
+# 1. substitua/edite a pasta do addon e ajuste a versao no addon.xml
+# 2. regenere docs/
+powershell -ExecutionPolicy Bypass -File .\build.ps1
 
-## Desenvolvimento
-
-```bash
-# clonar
-git clone https://github.com/fenixflix/team-fenix.git
-
-# empacotar para instalação no Kodi (PowerShell)
-Compress-Archive -Path plugin.video.fenix.flix -DestinationPath plugin.video.fenix.flix-1.0.0.zip -Force
+# 3. publique
+git add -A
+git commit -m "Atualiza addon para vX.Y.Z"
+git push
 ```
+
+O `build.ps1` empacota cada pasta de addon em `docs/<id>/<id>-<versao>.zip`
+(com caminhos usando `/`, exigido pelo Kodi), copia `icon.png`/`fanart.jpg` e
+regenera `addons.xml` + `addons.xml.md5`.
 
 ## Aviso legal
 
-O autor não hospeda nem possui nenhum conteúdo encontrado neste addon e não é responsável pelo uso do conteúdo acessado. Este addon não é afiliado à Kodi, à Team Kodi ou à XBMC Foundation. Projeto sem fins lucrativos, disponibilizado para fins educacionais.
+O autor nao hospeda nem possui nenhum conteudo encontrado neste addon e nao e
+responsavel pelo uso do conteudo acessado. Este addon nao e afiliado a Kodi, a
+Team Kodi ou a XBMC Foundation. Projeto sem fins lucrativos, disponibilizado
+para fins educacionais.
 
-## Créditos
+## Creditos
 
-- **Team Fênix** — desenvolvimento e manutenção
-- Baseado em projeto de código aberto sob licença **GPL-2.0-or-later**
+- **Team Fênix** — desenvolvimento e manutencao
+- Baseado em projeto de codigo aberto sob licenca **GPL-2.0-or-later**
 
 ---
 

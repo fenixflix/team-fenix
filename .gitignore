@@ -21,6 +21,6 @@ desktop.ini
 .idea/
 *.swp
 
-# Builds
+# Builds locais (os zips do repositorio ficam em docs/ e sao versionados)
 dist/
-*.zip
+/*.zip

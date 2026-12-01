@@ -13,3 +13,7 @@
 *.jpg   binary
 *.jpeg  binary
 *.zip   binary
+
+# O addons.xml e o checksum precisam ficar byte a byte como gerados
+docs/addons.xml      binary
+docs/addons.xml.md5  binary
