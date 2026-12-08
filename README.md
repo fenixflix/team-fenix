@@ -46,54 +46,30 @@ team-fenix/
 │   ├── addons.xml.md5         # checksum do indice
 │   ├── plugin.video.fenix.flix/
 │   └── repository.teamfenix/
-├── plugin.video.fenix.flix/   # codigo-fonte do addon
+├── plugin.video.fenix.flix/   # build protegido do addon (pronto para publicar)
 └── repository.teamfenix/      # addon do repositorio (icon, fanart, addon.xml)
 ```
 
 O repositório é servido em **https://fenixflix.github.io/team-fenix/** (GitHub Pages, pasta `docs/`).
 
-## Estrutura do addon
+## Integridade e proteção
 
-```
-plugin.video.fenix.flix/
-├── addon.xml                  # Manifesto do addon (id, versao, dependencias)
-├── default.py                 # Loader do ponto de entrada (plugin)
-├── service.py                 # Loader do servico em segundo plano
-├── _fenix_core.py             # Runtime de carga (decifra e executa o bytecode)
-├── *.fbc                      # Bytecode comprimido e cifrado, por versao de Python
-└── resources/
-    ├── settings.xml           # Configuracoes do addon
-    ├── lib/                   # Modulos internos (VOD, live, proxy, EPG, TMDB...)
-    ├── fenix_live/            # Dados do catalogo de TV ao vivo
-    ├── images/                # Icones e bandeiras
-    ├── language/              # Traducoes (pt_BR, en_gb)
-    ├── screenshots/           # Capturas de tela
-    └── skins/Default/         # Janelas e midia da skin
-```
+O Fênix Flix é distribuído apenas em formato compilado. Cada arquivo do addon é
+conferido no carregamento: se qualquer componente for alterado, o addon recusa a
+execução e orienta a reinstalação pela fonte oficial.
 
-Cada `.py` do addon e apenas um loader de ~15 linhas; o codigo real esta no
-container `.fbc` correspondente, gravado como **bytecode** (nao como fonte),
-comprimido com zlib e cifrado com HMAC-SHA256 (encrypt-then-MAC).
+Por segurança, não publicamos detalhes de implementação interna, esquema de
+empacotamento, chaves ou caminhos do código. Builds de teste seguem a mesma
+regra.
 
-O container traz uma variante por versao de Python, escolhida em tempo de
-execucao, o que cobre **todas as versoes atuais do Kodi**:
-
-| Kodi | Python |
-|---|---|
-| 19 Matrix | 3.9 |
-| 20 Nexus / 21 Omega | 3.11 |
-| 22 Piers | 3.14 |
-| 23 (master) | 3.15 |
-
-Essa abordagem substituiu o PyArmor: o Kodi cria um sub-interpretador novo a
-cada execucao de addon (`Py_NewInterpreter`), e o runtime nativo do PyArmor 7
-so gera bytecode para o Python usado no build (3.8) e o do PyArmor 8/9 falha a
-partir do segundo sub-interpretador. O loader atual nao usa runtime nativo.
+Encontrou um problema de segurança? Fale com a Team Fênix em privado. Não abra
+issue pública com detalhes técnicos, provas de conceito ou trechos de código.
 
 ## Atualizar o repositorio
 
 ```powershell
-# 1. substitua/edite a pasta do addon e ajuste a versao no addon.xml
+# 1. gere o build protegido do addon e substitua a pasta plugin.video.fenix.flix/
+#    (nao edite arquivos internos do build: qualquer alteracao invalida a integridade)
 # 2. regenere docs/
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 
@@ -117,7 +93,6 @@ para fins educacionais.
 ## Creditos
 
 - **Team Fênix** — desenvolvimento e manutencao
-- Baseado em projeto de codigo aberto sob licenca **GPL-2.0-or-later**
 
 ---
 
