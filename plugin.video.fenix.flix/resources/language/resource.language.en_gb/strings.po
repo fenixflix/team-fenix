@@ -442,7 +442,7 @@ msgstr ""
 
 
 msgctxt "#30113"
-msgid "20"
+msgid "21"
 msgstr ""
 
 msgctxt "#30114"
@@ -556,3 +556,12 @@ msgstr "Adaptive automatic (Pluto)"
 msgctxt "#30135"
 msgid "Best screen-compatible quality (fixed)"
 msgstr "Best screen-compatible quality (fixed)"
+
+
+msgctxt "#30136"
+msgid ""
+msgstr "Fenix panel HTTPS URL"
+
+msgctxt "#30137"
+msgid ""
+msgstr "Enter the panel HTTPS address after configuring Cloudflare Tunnel. Leave blank to keep the legacy endpoint. HTTP does not protect data in transit."

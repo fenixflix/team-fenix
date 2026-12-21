@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">50</defaultcontrol>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>fanart_fenix.jpg</texture>
+            <aspectratio>scale</aspectratio>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="E6000000">black.png</texture>
+        </control>
+
+        <control type="image">
+            <left>48</left><top>28</top><width>90</width><height>90</height>
+            <texture>logo_fenix.png</texture>
+            <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label" id="10">
+            <left>150</left><top>40</top><width>1000</width><height>45</height>
+            <font>font34_title</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <label>[B][COLOR firebrick]Menu[/COLOR][/B]</label>
+        </control>
+        <control type="label" id="11">
+            <left>150</left><top>90</top><width>1000</width><height>30</height>
+            <font>font12</font>
+            <textcolor>FFB22222</textcolor>
+            <label>Escolha uma categoria</label>
+        </control>
+        <control type="label">
+            <left>1500</left><top>40</top><width>380</width><height>40</height>
+            <font>font20</font>
+            <align>right</align>
+            <textcolor>FFB22222</textcolor>
+            <label>$INFO[System.Time]</label>
+        </control>
+
+        <control type="list" id="50">
+            <left>80</left><top>160</top><width>1000</width><height>760</height>
+            <scrolltime>200</scrolltime>
+            <itemlayout height="72" width="1000">
+                <control type="image">
+                    <left>0</left><top>4</top><width>980</width><height>64</height>
+                    <texture>row_nofocus.png</texture>
+                </control>
+                <control type="label">
+                    <left>28</left><top>4</top><width>920</width><height>64</height>
+                    <font>font14</font>
+                    <textcolor>FFDDDDDD</textcolor>
+                    <aligny>center</aligny>
+                    <info>ListItem.Label</info>
+                </control>
+            </itemlayout>
+            <focusedlayout height="72" width="1000">
+                <control type="image">
+                    <left>0</left><top>4</top><width>980</width><height>64</height>
+                    <texture>row_focus.png</texture>
+                </control>
+                <control type="label">
+                    <left>28</left><top>4</top><width>920</width><height>64</height>
+                    <font>font14</font>
+                    <textcolor>FFFFFFFF</textcolor>
+                    <aligny>center</aligny>
+                    <info>ListItem.Label</info>
+                </control>
+            </focusedlayout>
+        </control>
+
+        <control type="image">
+            <left>1200</left><top>280</top><width>600</width><height>420</height>
+            <texture colordiffuse="33FFFFFF">logo_fenix.png</texture>
+            <aspectratio>keep</aspectratio>
+        </control>
+
+        <control type="image">
+            <left>0</left><top>980</top><width>1920</width><height>2</height>
+            <texture colordiffuse="FFB22222">transparent.png</texture>
+        </control>
+        <control type="label" id="90">
+            <left>40</left><top>1000</top><width>1840</width><height>40</height>
+            <font>font12</font>
+            <textcolor>FFB22222</textcolor>
+            <label>[B]FÊNIX NEWS[/B]  ·  Team Fênix Firebrick</label>
+            <scroll>true</scroll>
+        </control>
+    </controls>
+</window>

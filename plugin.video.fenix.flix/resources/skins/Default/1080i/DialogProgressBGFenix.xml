@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog">
+    <defaultcontrol>-</defaultcontrol>
+    <controls>
+        <control type="group">
+            <animation effect="slide" start="0,40" end="0,0" time="250" tween="cubic" easing="out">WindowOpen</animation>
+            <animation effect="fade" start="0" end="100" time="250">WindowOpen</animation>
+            <animation effect="slide" start="0,0" end="0,40" time="200" tween="cubic" easing="in">WindowClose</animation>
+            <animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
+            <control type="image">
+                <left>1280</left><top>860</top><width>600</width><height>140</height>
+                <texture colordiffuse="F01A1A1A">white.png</texture>
+            </control>
+            <control type="image">
+                <left>1280</left><top>860</top><width>8</width><height>140</height>
+                <texture colordiffuse="FFB22222">white.png</texture>
+            </control>
+            <control type="image">
+                <left>1296</left><top>870</top><width>120</width><height>120</height>
+                <texture>spinner_fenix.png</texture>
+                <aspectratio>keep</aspectratio>
+                <animation effect="rotate" center="auto" start="0" end="360" time="900" loop="true" condition="true">Conditional</animation>
+            </control>
+            <control type="image">
+                <left>1324</left><top>898</top><width>64</width><height>64</height>
+                <texture>logo_fenix.png</texture>
+                <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label" id="201">
+                <left>1426</left><top>876</top><width>430</width><height>32</height>
+                <font>font13</font>
+                <textcolor>FFB22222</textcolor>
+                <scroll>true</scroll>
+                <label>[B]FÊNIX FLIX[/B]</label>
+            </control>
+            <control type="label" id="200">
+                <left>1426</left><top>912</top><width>430</width><height>36</height>
+                <font>font12</font>
+                <textcolor>FFF2F2F2</textcolor>
+                <scroll>true</scroll>
+                <label>Carregando...</label>
+            </control>
+            <control type="progress" id="100">
+                <left>1426</left><top>962</top><width>430</width><height>14</height>
+                <texturebg>barra_bg.png</texturebg>
+                <lefttexture>barra_fill_left.png</lefttexture>
+                <midtexture>barra_fill_mid.png</midtexture>
+                <righttexture>barra_fill_right.png</righttexture>
+            </control>
+        </control>
+    </controls>
+</window>

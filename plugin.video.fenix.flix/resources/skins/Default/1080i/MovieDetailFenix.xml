@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">3001</defaultcontrol>
+    <controls>
+        <!-- Fanart de fundo -->
+        <control type="image" id="100">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>fanart_fenix.jpg</texture>
+            <aspectratio>scale</aspectratio>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="CC000000">black.png</texture>
+        </control>
+        <!-- Gradiente lateral esquerdo -->
+        <control type="image">
+            <left>0</left><top>0</top><width>900</width><height>1080</height>
+            <texture colordiffuse="E0101010">black.png</texture>
+        </control>
+
+        <!-- Poster -->
+        <control type="image" id="101">
+            <left>80</left><top>140</top><width>420</width><height>630</height>
+            <aspectratio align="center" aligny="center">keep</aspectratio>
+            <texture>poster_nofocus.png</texture>
+            <bordertexture border="6">poster_focus.png</bordertexture>
+            <bordersize>2</bordersize>
+        </control>
+
+        <!-- Título -->
+        <control type="label" id="10">
+            <left>560</left><top>130</top><width>1280</width><height>70</height>
+            <font>font30</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <aligny>center</aligny>
+            <scroll>true</scroll>
+            <label>[B]Filme[/B]</label>
+        </control>
+
+        <!-- Estrelas / votos -->
+        <control type="label" id="11">
+            <left>560</left><top>205</top><width>800</width><height>36</height>
+            <font>font14</font>
+            <textcolor>FFFFD700</textcolor>
+            <aligny>center</aligny>
+            <label></label>
+        </control>
+
+        <!-- Chips: IMDb / classificação / ano / duração -->
+        <control type="label" id="12">
+            <left>560</left><top>250</top><width>1280</width><height>42</height>
+            <font>font13</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <aligny>center</aligny>
+            <label></label>
+        </control>
+
+        <!-- Gêneros -->
+        <control type="label" id="13">
+            <left>560</left><top>305</top><width>1280</width><height>40</height>
+            <font>font13</font>
+            <textcolor>FFB22222</textcolor>
+            <aligny>center</aligny>
+            <label></label>
+        </control>
+
+        <!-- Sinopse -->
+        <control type="textbox" id="14">
+            <left>560</left><top>365</top><width>1280</width><height>320</height>
+            <font>font14</font>
+            <textcolor>FFE8E8E8</textcolor>
+            <align>justify</align>
+            <autoscroll time="3500" delay="5000" repeat="6000">true</autoscroll>
+        </control>
+
+        <!-- Botão Assistir Agora -->
+        <control type="button" id="3001">
+            <left>560</left><top>720</top><width>360</width><height>72</height>
+            <font>font16</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>[B]▶  Assistir Agora[/B]</label>
+            <texturenofocus colordiffuse="FFB22222">white.png</texturenofocus>
+            <texturefocus colordiffuse="FFE53935">white.png</texturefocus>
+            <onright>3002</onright>
+            <ondown>3003</ondown>
+        </control>
+
+        <!-- Botão Escolher Fonte -->
+        <control type="button" id="3002">
+            <left>940</left><top>720</top><width>320</width><height>72</height>
+            <font>font14</font>
+            <textcolor>FFF2F2F2</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>Escolher Fonte</label>
+            <texturenofocus>btn_fenix_nofocus.png</texturenofocus>
+            <texturefocus>btn_fenix_focus.png</texturefocus>
+            <onleft>3001</onleft>
+            <onright>3003</onright>
+            <ondown>3003</ondown>
+        </control>
+
+        <!-- Botão Voltar -->
+        <control type="button" id="3003">
+            <left>1280</left><top>720</top><width>220</width><height>72</height>
+            <font>font14</font>
+            <textcolor>FFCCCCCC</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>Voltar</label>
+            <texturenofocus>btn_small_nofocus.png</texturenofocus>
+            <texturefocus>btn_small_focus.png</texturefocus>
+            <onleft>3002</onleft>
+            <onup>3001</onup>
+        </control>
+
+        <!-- Rodapé status -->
+        <control type="label" id="15">
+            <left>560</left><top>820</top><width>1280</width><height>36</height>
+            <font>font12</font>
+            <textcolor>FF888888</textcolor>
+            <label></label>
+        </control>
+    </controls>
+</window>

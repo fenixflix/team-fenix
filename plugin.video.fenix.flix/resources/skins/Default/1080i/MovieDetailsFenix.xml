@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+    <defaultcontrol always="true">100</defaultcontrol>
+    <controls>
+        <!-- Plano de fundo e escurecimento -->
+        <control type="image" id="12">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>fanart_fenix.jpg</texture>
+            <aspectratio>scale</aspectratio>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="E6000000">black.png</texture>
+        </control>
+
+        <!-- Cartão principal -->
+        <control type="image">
+            <left>60</left><top>110</top><width>1800</width><height>820</height>
+            <texture colordiffuse="D91A1A1A">white.png</texture>
+        </control>
+        <control type="image">
+            <left>60</left><top>110</top><width>1800</width><height>6</height>
+            <texture colordiffuse="FFB22222">white.png</texture>
+        </control>
+
+        <!-- Cabeçalho -->
+        <control type="label" id="50">
+            <left>100</left><top>58</top><width>900</width><height>36</height>
+            <font>font13</font>
+            <textcolor>FFB22222</textcolor>
+            <label>[B]FÊNIX FLIX  ·  DETALHES[/B]</label>
+        </control>
+        <control type="label">
+            <left>1520</left><top>58</top><width>300</width><height>36</height>
+            <font>font12</font>
+            <align>right</align>
+            <textcolor>FF888888</textcolor>
+            <label>$INFO[System.Time]</label>
+        </control>
+
+        <!-- Capa -->
+        <control type="image">
+            <left>92</left><top>147</top><width>436</width><height>646</height>
+            <texture colordiffuse="FF000000">white.png</texture>
+        </control>
+        <control type="image" id="11">
+            <left>100</left><top>155</top><width>420</width><height>630</height>
+            <texture>poster_focus.png</texture>
+            <aspectratio>keep</aspectratio>
+        </control>
+
+        <!-- Título e ficha técnica -->
+        <control type="label" id="10">
+            <left>560</left><top>140</top><width>1240</width><height>88</height>
+            <font>font34_title</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FFFFFFFF</textcolor>
+            <scroll>true</scroll>
+            <label>[B]Filme[/B]</label>
+        </control>
+
+        <control type="label" id="20">
+            <left>560</left><top>240</top><width>340</width><height>44</height>
+            <font>font20</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FFFFFFFF</textcolor>
+            <label>[COLOR FF888888]TMDB[/COLOR] [B][COLOR FFB22222]★ 0.0[/COLOR][/B][COLOR FF888888] / 10[/COLOR]</label>
+        </control>
+        <control type="label" id="21">
+            <left>910</left><top>244</top><width>540</width><height>40</height>
+            <font>font16</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FFD8D8D8</textcolor>
+            <label></label>
+        </control>
+        <control type="label" id="22">
+            <left>1450</left><top>246</top><width>350</width><height>38</height>
+            <font>font12</font>
+            <align>right</align><aligny>center</aligny>
+            <textcolor>FF999999</textcolor>
+            <label></label>
+        </control>
+
+        <control type="label" id="23">
+            <left>560</left><top>294</top><width>1240</width><height>36</height>
+            <font>font14</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FFCFCFCF</textcolor>
+            <scroll>true</scroll>
+            <label></label>
+        </control>
+        <control type="label" id="24">
+            <left>560</left><top>332</top><width>1240</width><height>36</height>
+            <font>font14</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FF9A9A9A</textcolor>
+            <scroll>true</scroll>
+            <label></label>
+        </control>
+
+        <control type="image">
+            <left>560</left><top>378</top><width>1240</width><height>2</height>
+            <texture colordiffuse="FFB22222">white.png</texture>
+        </control>
+
+        <!-- Sinopse -->
+        <control type="label">
+            <left>560</left><top>394</top><width>400</width><height>30</height>
+            <font>font13</font>
+            <textcolor>FFB22222</textcolor>
+            <label>[B]SINOPSE[/B]</label>
+        </control>
+        <control type="textbox" id="30">
+            <left>560</left><top>430</top><width>1240</width><height>320</height>
+            <font>font15</font>
+            <textcolor>FFE8E8E8</textcolor>
+            <align>left</align>
+            <autoscroll time="4000" delay="6000" repeat="6000">true</autoscroll>
+        </control>
+
+        <!-- Rodapé e ações -->
+        <control type="label" id="40">
+            <left>560</left><top>782</top><width>1200</width><height>30</height>
+            <font>font12</font>
+            <align>left</align><aligny>center</aligny>
+            <textcolor>FF9A9A9A</textcolor>
+            <label>A primeira fonte disponível será reproduzida automaticamente.</label>
+        </control>
+
+        <!-- Seletor Firebrick de temporadas/episódios/capítulos dentro da ficha -->
+        <control type="group" id="300">
+            <depth>DepthMax</depth>
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <visible>String.IsEqual(Window.Property(fenix.selector),open)</visible>
+            <control type="image">
+                <left>0</left><top>0</top><width>1920</width><height>1080</height>
+                <texture colordiffuse="D9000000">black.png</texture>
+            </control>
+            <control type="image">
+                <left>180</left><top>86</top><width>1560</width><height>912</height>
+                <texture colordiffuse="F21A1A1A">white.png</texture>
+            </control>
+            <control type="image">
+                <left>180</left><top>86</top><width>1560</width><height>6</height>
+                <texture colordiffuse="FFB22222">white.png</texture>
+            </control>
+            <control type="label" id="310">
+                <left>230</left><top>116</top><width>1460</width><height>46</height>
+                <font>font20</font>
+                <textcolor>FFB22222</textcolor>
+                <label>[B]TEMPORADAS[/B]</label>
+            </control>
+            <control type="label" id="311">
+                <left>230</left><top>162</top><width>1460</width><height>34</height>
+                <font>font14</font>
+                <textcolor>FFFFFFFF</textcolor>
+                <scroll>true</scroll>
+                <label></label>
+            </control>
+            <control type="label" id="312">
+                <left>230</left><top>200</top><width>1460</width><height>34</height>
+                <font>font12</font>
+                <textcolor>FF9A9A9A</textcolor>
+                <label>Selecione uma temporada.</label>
+            </control>
+            <control type="image" id="313">
+                <left>930</left><top>480</top><width>60</width><height>60</height>
+                <texture>spinner_fenix.png</texture>
+                <aspectratio>keep</aspectratio>
+                <animation effect="rotate" center="auto" start="0" end="360" time="950" loop="true" condition="true">Conditional</animation>
+            </control>
+            <control type="list" id="320">
+                <left>230</left><top>246</top><width>1460</width><height>620</height>
+                <scrolltime>180</scrolltime>
+                <ondown>330</ondown>
+                <itemlayout height="64" width="1460">
+                    <control type="image">
+                        <left>0</left><top>2</top><width>1456</width><height>60</height>
+                        <texture>row_nofocus.png</texture>
+                    </control>
+                    <control type="label">
+                        <left>20</left><top>2</top><width>1010</width><height>60</height>
+                        <font>font14</font>
+                        <textcolor>FFE0E0E0</textcolor>
+                        <aligny>center</aligny>
+                        <info>ListItem.Label</info>
+                    </control>
+                    <control type="label">
+                        <left>1040</left><top>2</top><width>390</width><height>60</height>
+                        <font>font12</font>
+                        <textcolor>FF9A9A9A</textcolor>
+                        <align>right</align><aligny>center</aligny>
+                        <info>ListItem.Label2</info>
+                    </control>
+                </itemlayout>
+                <focusedlayout height="64" width="1460">
+                    <control type="image">
+                        <left>0</left><top>2</top><width>1456</width><height>60</height>
+                        <texture>row_focus.png</texture>
+                    </control>
+                    <control type="image">
+                        <left>0</left><top>10</top><width>6</width><height>44</height>
+                        <texture colordiffuse="FFB22222">white.png</texture>
+                    </control>
+                    <control type="label">
+                        <left>20</left><top>2</top><width>1010</width><height>60</height>
+                        <font>font14</font>
+                        <textcolor>FFFFFFFF</textcolor>
+                        <aligny>center</aligny>
+                        <info>ListItem.Label</info>
+                    </control>
+                    <control type="label">
+                        <left>1040</left><top>2</top><width>390</width><height>60</height>
+                        <font>font12</font>
+                        <textcolor>FFD0D0D0</textcolor>
+                        <align>right</align><aligny>center</aligny>
+                        <info>ListItem.Label2</info>
+                    </control>
+                </focusedlayout>
+            </control>
+            <control type="button" id="330">
+                <left>230</left><top>892</top><width>250</width><height>62</height>
+                <font>font14</font>
+                <textcolor>FFF2F2F2</textcolor>
+                <focusedcolor>FFFFFFFF</focusedcolor>
+                <align>center</align><aligny>center</aligny>
+                <label>Fechar</label>
+                <texturenofocus>btn_small_nofocus.png</texturenofocus>
+                <texturefocus>btn_small_focus.png</texturefocus>
+                <onright>331</onright>
+                <onup>320</onup>
+            </control>
+            <control type="button" id="331">
+                <left>1490</left><top>892</top><width>250</width><height>62</height>
+                <font>font14</font>
+                <textcolor>FFCCCCCC</textcolor>
+                <focusedcolor>FFFFFFFF</focusedcolor>
+                <align>center</align><aligny>center</aligny>
+                <label>Fechar</label>
+                <texturenofocus>btn_small_nofocus.png</texturenofocus>
+                <texturefocus>btn_small_focus.png</texturefocus>
+                <onleft>330</onleft>
+                <onup>320</onup>
+            </control>
+        </control>
+
+        <!-- Carregamento Fênix centralizado: substitui o Busy azul nativo do Kodi -->
+        <control type="group" id="210">
+            <depth>DepthMax</depth>
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <control type="image">
+                <left>0</left><top>0</top><width>1920</width><height>1080</height>
+                <texture colordiffuse="B3000000">black.png</texture>
+            </control>
+            <control type="image">
+                <left>640</left><top>380</top><width>640</width><height>320</height>
+                <texture>loading_panel_fenix.png</texture>
+                <aspectratio>stretch</aspectratio>
+            </control>
+            <control type="image">
+                <left>880</left><top>398</top><width>160</width><height>160</height>
+                <texture>spinner_fenix.png</texture>
+                <aspectratio>keep</aspectratio>
+                <animation effect="rotate" center="auto" start="0" end="360" time="1100" loop="true" condition="true">Conditional</animation>
+            </control>
+            <control type="image">
+                <left>927</left><top>445</top><width>66</width><height>66</height>
+                <texture>logo_fenix.png</texture>
+                <aspectratio>keep</aspectratio>
+            </control>
+            <control type="label" id="212">
+                <left>680</left><top>566</top><width>560</width><height>44</height>
+                <font>font20</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFFFFFFF</textcolor>
+                <label>Preparando o filme</label>
+            </control>
+            <control type="label" id="213">
+                <left>680</left><top>612</top><width>560</width><height>34</height>
+                <font>font15</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFD0D0D0</textcolor>
+                <scroll>true</scroll>
+                <label></label>
+            </control>
+            <control type="label" id="214">
+                <left>680</left><top>654</top><width>560</width><height>26</height>
+                <font>font12</font>
+                <align>center</align><aligny>center</aligny>
+                <textcolor>FFE05A3A</textcolor>
+                <label>Localizando a primeira fonte...</label>
+            </control>
+        </control>
+
+        <control type="button" id="100">
+            <left>560</left><top>832</top><width>420</width><height>82</height>
+            <font>font16</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>[B]▶  ASSISTIR AGORA[/B]</label>
+            <texturenofocus colordiffuse="FFB22222">white.png</texturenofocus>
+            <texturefocus colordiffuse="FFE53935">white.png</texturefocus>
+            <onright>101</onright>
+            <visible>!String.IsEqual(Window.Property(fenix.selector),open)</visible>
+        </control>
+        <control type="button" id="101">
+            <left>1000</left><top>832</top><width>280</width><height>82</height>
+            <font>font14</font>
+            <textcolor>FFF2F2F2</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>Escolher Fonte</label>
+            <texturenofocus>btn_small_nofocus.png</texturenofocus>
+            <texturefocus>btn_small_focus.png</texturefocus>
+            <onleft>100</onleft>
+            <onright>102</onright>
+            <visible>!String.IsEqual(Window.Property(fenix.selector),open)</visible>
+        </control>
+        <control type="button" id="102">
+            <left>1300</left><top>832</top><width>180</width><height>82</height>
+            <font>font14</font>
+            <textcolor>FFCCCCCC</textcolor>
+            <focusedcolor>FFFFFFFF</focusedcolor>
+            <align>center</align><aligny>center</aligny>
+            <label>Fechar</label>
+            <texturenofocus>btn_small_nofocus.png</texturenofocus>
+            <texturefocus>btn_small_focus.png</texturefocus>
+            <onleft>101</onleft>
+            <visible>!String.IsEqual(Window.Property(fenix.selector),open)</visible>
+        </control>
+
+        <control type="label">
+            <left>1500</left><top>850</top><width>340</width><height>30</height>
+            <font>font11</font>
+            <align>right</align><aligny>center</aligny>
+            <textcolor>FF777777</textcolor>
+            <label>Team Fênix</label>
+            <visible>!String.IsEqual(Window.Property(fenix.selector),open)</visible>
+        </control>
+    </controls>
+</window>

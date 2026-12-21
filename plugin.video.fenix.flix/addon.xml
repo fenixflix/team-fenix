@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="plugin.video.fenix.flix"
-       version="1.0.0"
+       version="1.0.1"
        name="[B][COLOR firebrick]FENIX[/COLOR] [COLOR white]FLIX[/COLOR][/B]"
        provider-name="Team Fênix">
     <requires>
@@ -31,12 +31,19 @@ l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/
             <screenshot>resources/screenshots/03.jpg</screenshot>
         </assets>
         <news>
-v1.0.0 (2026 - 2027)
+
+v1.0.1 (2026)
+- Nova interface Team Fênix Firebrick
+- Menus Firebrick, EPG/previa ao vivo, News TMDB e Pluto oficial
+
+v1.0.0 (2026)
 - Fênix - Renascendo das cinzas e trazendo os melhores conteudos para vôce... TMJ!
 - Menu: TV ao Vivo, Filmes, Séries, Animes, Novelas e Pluto TV!
 - Popup de boas-vindas/suporte ao abrir o addon
 - Baseado em projeto de código aberto (GPL-2.0-or-later)
 - Team Fênix
+        UI Firebrick + Premium = popup boas-vindas
+        
         </news>
     </extension>
 </addon>

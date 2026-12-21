@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window type="dialog">
+    <defaultcontrol>-</defaultcontrol>
+    <controls>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture>fanart_fenix.jpg</texture>
+            <aspectratio>scale</aspectratio>
+        </control>
+        <control type="image">
+            <left>0</left><top>0</top><width>1920</width><height>1080</height>
+            <texture colordiffuse="B3000000">black.png</texture>
+        </control>
+        <control type="image">
+            <left>640</left><top>380</top><width>640</width><height>320</height>
+            <texture>loading_panel_fenix.png</texture>
+            <aspectratio>stretch</aspectratio>
+        </control>
+        <control type="image">
+            <left>890</left><top>398</top><width>140</width><height>140</height>
+            <texture>spinner_fenix.png</texture>
+            <aspectratio>keep</aspectratio>
+            <animation effect="rotate" center="auto" start="0" end="360" time="1100" loop="true" condition="true">Conditional</animation>
+        </control>
+        <control type="image">
+            <left>928</left><top>436</top><width>64</width><height>64</height>
+            <texture>logo_fenix.png</texture>
+            <aspectratio>keep</aspectratio>
+        </control>
+        <control type="label" id="200">
+            <left>680</left><top>566</top><width>560</width><height>44</height>
+            <align>center</align><aligny>center</aligny>
+            <font>font20</font>
+            <textcolor>FFFFFFFF</textcolor>
+            <label>Carregando...</label>
+        </control>
+        <control type="label" id="201">
+            <left>680</left><top>616</top><width>560</width><height>30</height>
+            <align>center</align><aligny>center</aligny>
+            <font>font12</font>
+            <textcolor>FFE05A3A</textcolor>
+            <label>[B]FÊNIX FLIX[/B]</label>
+        </control>
+    </controls>
+</window>

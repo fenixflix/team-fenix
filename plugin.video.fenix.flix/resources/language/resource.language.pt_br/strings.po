@@ -442,8 +442,8 @@ msgstr "Português (Portugal)"
 
 
 msgctxt "#30113"
-msgid "20"
-msgstr "20"
+msgid "21"
+msgstr "21"
 
 msgctxt "#30114"
 msgid "40"
@@ -556,3 +556,12 @@ msgstr "Adaptativo automático (Pluto)"
 msgctxt "#30135"
 msgid ""
 msgstr "Melhor qualidade compatível com a tela (fixa)"
+
+
+msgctxt "#30136"
+msgid ""
+msgstr "URL HTTPS do painel Fênix"
+
+msgctxt "#30137"
+msgid ""
+msgstr "Informe o endereço HTTPS do painel após configurar o Cloudflare Tunnel. Deixe vazio para manter o endereço legado. HTTP não protege os dados em trânsito."

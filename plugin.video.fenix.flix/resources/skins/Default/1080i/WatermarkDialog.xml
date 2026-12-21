@@ -1,10 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <window>
     <controls>
-        <control type="image" id="4001">
-            <left>1660</left><top>857</top><width>230</width><height>193</height>
+        <control type="image" id="100">
+            <left>0</left><top>990</top><width>1920</width><height>90</height>
             <texture>watermark_rodape.png</texture>
-            <aspectratio>keep</aspectratio>
+            <aspectratio>stretch</aspectratio>
+        </control>
+        <control type="label" id="101">
+            <left>36</left><top>1020</top><width>500</width><height>32</height>
+            <font>font13</font>
+            <textcolor>FFB22222</textcolor>
+            <label>[B]FÊNIX FLIX[/B]</label>
         </control>
     </controls>
 </window>

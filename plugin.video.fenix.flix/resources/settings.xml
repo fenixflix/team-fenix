@@ -3,6 +3,22 @@
   <section id="plugin.video.fenix.flix">
     <category id="general" label="30000" help="">
       <group id="1" label="">
+        <setting id="fenix_panel_url" type="string" label="30136" help="30137">
+          <level>1</level>
+          <default></default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string" />
+        </setting>
+        <setting id="whosamung_key" type="string" label="Whos.amung.us (codigo visitantes)" help="Monitoramento externo de visitantes. Chave da pagina whos.amung.us/stats/readers/SUA-CHAVE. Deixe vazio para desativar.">
+          <level>1</level>
+          <default>qu6la74bnv</default>
+          <constraints>
+            <allowempty>true</allowempty>
+          </constraints>
+          <control type="edit" format="string" />
+        </setting>
         <setting id="paginainicial" type="integer" label="30001" help="">
           <level>0</level>
           <default>0</default>
