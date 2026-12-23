@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="plugin.video.fenix.flix"
-       version="1.0.1"
+       version="1.0.2"
        name="[B][COLOR firebrick]FENIX[/COLOR] [COLOR white]FLIX[/COLOR][/B]"
-       provider-name="Team Fênix">
+       provider-name="Team Fenix">
     <requires>
         <import addon="xbmc.python" version="3.0.0" />
         <import addon="script.module.requests"/>
@@ -13,13 +13,13 @@
     </extension>
     <extension point="xbmc.service" library="service.py" />
     <extension point="xbmc.addon.metadata">
-        <summary lang="pt_BR">TV [COLOR firebrick]l[/COLOR] FILMES [COLOR firebrick]l[/COLOR] SERIES [COLOR firebrick]l[/COLOR] ANIMES [COLOR firebrick]l[/COLOR] LANCAMENTOS [COLOR firebrick]l[/COLOR] FHD [COLOR firebrick]l[/COLOR] 4K</summary>
-	
-	<description lang="pt_BR">[COLOR firebrick]l[/COLOR] O autor nao hospeda nem possui nenhum conteudo encontrado neste addon. O autor nao e responsavel pelo uso e pelo conteudo encontrado neste addon [COLOR firebrick]l[/COLOR]
+        <summary lang="pt_BR">TV AO VIVO [COLOR firebrick]l[/COLOR] FILMES [COLOR firebrick]l[/COLOR] SERIES [COLOR firebrick]l[/COLOR] ANIMES [COLOR firebrick]l[/COLOR] NOVELAS [COLOR firebrick]l[/COLOR] FHD [COLOR firebrick]l[/COLOR] 4K</summary>
+    
+    <description lang="pt_BR">[COLOR firebrick]l[/COLOR] O autor nao hospeda nem possui nenhum conteudo encontrado neste addon. O autor nao e responsavel pelo uso e pelo conteudo encontrado neste addon [COLOR firebrick]l[/COLOR]
 
 l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/COLOR]</description>
     <disclaimer lang="pt_BR">O autor nao e de forma alguma afiliado a Kodi, a Team Kodi ou a XBMC Foundation. Este e um recurso sem fins lucrativos, organizado exclusivamente para fins educacionais e protegido pela doutrina de uso justo da Lei de Direitos Autorais, especificamente a secao 107, que promove a liberdade de expressao, permitindo o uso nao licenciado de obras protegidas por direitos autorais.</disclaimer>
-	<website>www.fenixflix.ml</website>
+    <website>https://is.gd/grupoteamfenix</website>
     <email></email>
         <platform>all</platform>
         <license>GPL-2.0-or-later</license>
@@ -32,16 +32,20 @@ l [COLOR firebrick]FENIX[/COLOR] FLIX - O MELHOR DO CINEMA! [COLOR firebrick]l[/
         </assets>
         <news>
 
+v1.0.2 (2026)
+- Novas fontes de canais filmes e series.
+- Correção de transição de menus.
+
 v1.0.1 (2026)
-- Nova interface Team Fênix Firebrick
-- Menus Firebrick, EPG/previa ao vivo, News TMDB e Pluto oficial
+- Nova interface Team Fenix Firebrick.
+- Menus Firebrick, EPG/previa ao vivo, News TMDB e Pluto oficial.
 
 v1.0.0 (2026)
-- Fênix - Renascendo das cinzas e trazendo os melhores conteudos para vôce... TMJ!
-- Menu: TV ao Vivo, Filmes, Séries, Animes, Novelas e Pluto TV!
+- Fenix - Renascendo das cinzas e trazendo os melhores conteudos para vce... TMJ!
+- Menu: TV ao Vivo, Filmes, Series, Animes, Novelas e Pluto TV!
 - Popup de boas-vindas/suporte ao abrir o addon
-- Baseado em projeto de código aberto (GPL-2.0-or-later)
-- Team Fênix
+- Baseado em projeto de codigo aberto (GPL-2.0-or-later)
+- Team Fenix
         UI Firebrick + Premium = popup boas-vindas
         
         </news>

@@ -13,20 +13,20 @@
         </control>
 
         <control type="image">
-            <left>48</left><top>28</top><width>110</width><height>110</height>
+            <left>35</left><top>5</top><width>150</width><height>150</height>
             <texture>logo_fenix.png</texture>
             <aspectratio>keep</aspectratio>
         </control>
         <control type="label">
-            <left>170</left><top>45</top><width>700</width><height>45</height>
+            <left>200</left><top>40</top><width>760</width><height>55</height>
             <font>font34_title</font>
             <align>left</align>
             <textcolor>FFFFFFFF</textcolor>
             <label>[B][COLOR firebrick]FÊNIX[/COLOR] FLIX[/B]</label>
         </control>
         <control type="label">
-            <left>170</left><top>95</top><width>700</width><height>30</height>
-            <font>font12</font>
+            <left>200</left><top>100</top><width>760</width><height>30</height>
+            <font>font13</font>
             <align>left</align>
             <textcolor>FFB22222</textcolor>
             <label>O mundo é seu</label>
@@ -432,7 +432,7 @@
             <font>font12</font>
             <textcolor>FFAAAAAA</textcolor>
             <align>left</align><aligny>center</aligny>
-            <label>Firebrick UI  |  v1.0.5</label>
+            <label>Firebrick UI  |  v1.0.2</label>
         </control>
 
         <control type="label" id="4000">

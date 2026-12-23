@@ -14,7 +14,7 @@ try:
     _raw = open(_cp, 'rb').read()
 except OSError:
     raise ImportError('Team Fenix Protect: runtime ausente')
-if _h.sha256(_raw).hexdigest() != 'd8e5f79873317323183447118c20d42e3e09aa22b042cdef93d0346c45dcd224':
+if _h.sha256(_raw).hexdigest() != '092e69b9ae9b84853e3cb92ac17b62c69757e18a6acff5b6fdb9c201eb491868':
     raise ImportError('Team Fenix Protect: runtime adulterado')
 import importlib.util as _u
 if _d not in _s.path:
